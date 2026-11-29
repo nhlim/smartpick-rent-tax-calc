@@ -330,8 +330,8 @@
     list-style:none;display:flex;align-items:center;gap:5px;padding:2px 0;
   }
   .rows summary::-webkit-details-marker{display:none}
-  .rows summary::after{content:"▾";font-size:11px;transition:transform .2s}
-  .rows[open] summary::after{transform:rotate(180deg)}
+  .rows summary::after{content:"";width:6px;height:6px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:2px;transition:transform .2s}
+  .rows[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
   .rows table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:8px;font-variant-numeric:tabular-nums}
   .rows td{padding:6px 2px;border-bottom:1px dashed #e6eeeb;color:var(--ink-2);letter-spacing:-.01em}
   .rows td:last-child{text-align:right;font-weight:750;color:var(--ink);white-space:nowrap}
@@ -381,8 +381,8 @@
   .basis th,.basis td{border-bottom:1px solid #eef4f2;padding:5px 3px;text-align:right}
   .basis th:first-child,.basis td:first-child{text-align:left}
   .basis thead th{color:var(--sub);font-weight:650}
-  .basis th:nth-child(2),.basis td:nth-child(2){width:52px}
-  .basis th:nth-child(3),.basis td:nth-child(3){width:76px}
+  .basis th:nth-child(2),.basis td:nth-child(2){width:46px;padding-left:6px}
+  .basis th:nth-child(3),.basis td:nth-child(3){width:78px}
   .basis a{text-decoration:none;border-bottom:1px solid #cfe3dc}
   footer.note{text-align:center;font-size:11px;color:#8ba39d;line-height:1.6;letter-spacing:-.01em;margin:18px 4px 0}
 
@@ -625,8 +625,7 @@
   </section>
 
   <footer class="note">
-    <span style="display:block;max-width:340px;margin:0 auto">이 계산기는 2026년 귀속 세법 기준의 단순 계산 결과입니다. 실제 공제 여부·금액은 세대 구성, 주택 보유, 종합소득, 산출세액에 따라 달라질 수 있으니 회사 연말정산 담당자나 국세청(126)에서 최종 확인하세요.</span>
-    <a href="https://smartmoneykr.tistory.com" target="_blank" rel="noopener">스마트머니 절세노트</a>
+    2026년 귀속 세법 기준 단순 계산입니다. 실제 공제 여부·금액은 세대·소득·산출세액에 따라 달라질 수 있어요.<br>최종 확인은 국세청(126) 또는 회사 연말정산 담당자에게.<br><a href="https://smartmoneykr.tistory.com" target="_blank" rel="noopener">스마트머니 절세노트</a>
   </footer>
 </div>
 
