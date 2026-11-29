@@ -381,6 +381,8 @@
   .basis th,.basis td{border-bottom:1px solid #eef4f2;padding:5px 3px;text-align:right}
   .basis th:first-child,.basis td:first-child{text-align:left}
   .basis thead th{color:var(--sub);font-weight:650}
+  .basis th:nth-child(2),.basis td:nth-child(2){width:52px}
+  .basis th:nth-child(3),.basis td:nth-child(3){width:76px}
   .basis a{text-decoration:none;border-bottom:1px solid #cfe3dc}
   footer.note{text-align:center;font-size:11px;color:#8ba39d;line-height:1.6;letter-spacing:-.01em;margin:18px 4px 0}
 
@@ -409,7 +411,7 @@
   <header class="top">
     <span class="eyebrow"><i>🏠</i> 2026년 귀속 연말정산</span>
     <h1>월세 <span class="hl">세액공제 계산기</span></h1>
-    <p>월세 얼마를 돌려받을 수 있을까? 조건 넣고 바로 확인하세요.</p>
+    <p>월세 얼마를 돌려받을 수 있을까요?</p>
   </header>
 
   <!-- 1. 총급여 구간 -->
@@ -510,7 +512,7 @@
     <div class="res-body">
       <div class="stats">
         <div class="stat"><div class="k">연간 월세</div><div class="v" id="stAnnual">840만</div></div>
-        <div class="stat hi"><div class="k">공제대상<br>(1,000만 한도)</div><div class="v" id="stBase">840만</div></div>
+        <div class="stat hi"><div class="k">한도 적용 금액</div><div class="v" id="stBase">840만</div></div>
         <div class="stat"><div class="k">적용 공제율</div><div class="v" id="stRate">17%</div></div>
       </div>
 
@@ -556,7 +558,7 @@
     <span class="ic" aria-hidden="true">₩</span>
     <span class="bt">
       <b>스마트머니 절세노트</b>
-      <span>연말정산·금융·절세 비교, 계산 근거까지 정리해 둔 블로그</span>
+      <span>연말정산·금융·절세 비교 노트</span>
     </span>
     <span class="go" aria-hidden="true">↗</span>
   </a>
@@ -623,7 +625,8 @@
   </section>
 
   <footer class="note">
-    이 계산기는 2026년 귀속 세법 기준의 단순 계산 결과입니다. 실제 공제 여부·금액은 세대 구성, 주택 보유, 종합소득, 산출세액 등에 따라 달라질 수 있으니<br>회사 연말정산 담당자나 국세청(126)에서 최종 확인하세요.<br><a href="https://smartmoneykr.tistory.com" target="_blank" rel="noopener">스마트머니 절세노트</a>
+    <span style="display:block;max-width:340px;margin:0 auto">이 계산기는 2026년 귀속 세법 기준의 단순 계산 결과입니다. 실제 공제 여부·금액은 세대 구성, 주택 보유, 종합소득, 산출세액에 따라 달라질 수 있으니 회사 연말정산 담당자나 국세청(126)에서 최종 확인하세요.</span>
+    <a href="https://smartmoneykr.tistory.com" target="_blank" rel="noopener">스마트머니 절세노트</a>
   </footer>
 </div>
 
