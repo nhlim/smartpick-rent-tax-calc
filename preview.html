@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>모바일 뷰 미리보기</title>
+<style>
+  html,body{margin:0;background:#c9d8d2;font-family:-apple-system,"Malgun Gothic","Noto Sans KR",sans-serif}
+  .stage{display:flex;justify-content:center;padding:0}
+  .phone{width:390px;background:#fff;box-shadow:0 0 0 1px #b3c6bf}
+  iframe{display:block;width:390px;height:2600px;border:0}
+</style>
+</head>
+<body>
+<div class="stage"><div class="phone"><iframe id="f" src="/?v=preview" title="월세 세액공제 계산기 모바일 미리보기"></iframe></div></div>
+<script>
+  // iframe 내용 높이에 맞춰 늘리기
+  document.getElementById('f').addEventListener('load', function(){
+    try{
+      var h = this.contentDocument.documentElement.scrollHeight;
+      this.style.height = h + 'px';
+      document.title = 'h=' + h;
+    }catch(e){}
+  });
+</script>
+</body>
+</html>
